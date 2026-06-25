@@ -1,0 +1,37 @@
+venv/
+__pycache__/
+*.pyc
+.env
+mlruns/
+.dvc/cache
+notebooks/.ipynb_checkpoints
+
+# Local/runtime state
+data/user_profiles.json
+data/processed/
+_archive_non_runtime_*/
+*_git_upload_ready/
+*_git_upload_ready.zip
+*_git_upload_ready*.zip
+*_non_runtime_*.zip
+non_runtime_archive_*.zip
+
+# Non-runtime project artifacts
+research/
+scripts/
+src/
+templates/
+kubernetes/
+metrics/
+.dvc/
+.vscode/
+app.py
+main.py
+setup.py
+mlflow.db
+dvc.yaml
+dvc.lock
+.dvcignore
+
+# Keep deployed Voyager models
+!models/*.pkl
